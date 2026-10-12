@@ -45,3 +45,6 @@ nums1 = [1, 2, 3, 4]
 nums2 = [3, 1, 4, 2]
 nums3 = [6, 12, 3, 4, 6, 11, 20]
 print(s.find132pattern(nums1))
+
+print(s.createMins([1, 5, 0, 4]))
+print(s.createMins(nums2 ))
