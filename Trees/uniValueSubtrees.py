@@ -47,8 +47,7 @@ class Solution:
 s = Solution()
 root1 = [5, 1, 5, 5, 5, None, 5]
 tree1 = createTree(root1)
-print(s.countUnivalSubtrees(tree1))
-# root2 = []
-# tree2 = createTree(root2)
-# root3 = [5, 5, 5, 5, 5, None, 5]
-# tree3 = createTree(root3)
+root2 = []
+tree2 = createTree(root2)
+root3 = [5, 5, 5, 5, 5, None, 5]
+tree3 = createTree(root3)
